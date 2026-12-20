@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ftNavy" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E2952"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#FFFFFF"/>
+  <path d="M10 44C12 28 22 18 35 16" stroke="url(#ftNavy)" stroke-width="5" stroke-linecap="round"/>
+  <rect x="26" y="12" width="22" height="11" rx="3" transform="rotate(14 26 12)" fill="#1E2952"/>
+  <circle cx="48" cy="21" r="3" fill="#7C3AED"/>
+  <circle cx="33" cy="36" r="4.5" fill="#1E2952"/>
+  <path d="M25 51C25 45.5 28.5 42.5 33 42.5C37.5 42.5 41 45.5 41 51" fill="#1E2952"/>
+  <circle cx="22" cy="39" r="3.2" fill="#6D28D9"/>
+  <path d="M16.5 51C16.5 47 18.8 44.5 22 44.5C23.6 44.5 24.8 45.1 25.6 46" stroke="#6D28D9" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="44" cy="39" r="3.2" fill="#6D28D9"/>
+  <path d="M49.5 51C49.5 47 47.2 44.5 44 44.5C42.4 44.5 41.2 45.1 40.4 46" stroke="#6D28D9" stroke-width="3" stroke-linecap="round"/>
+</svg>

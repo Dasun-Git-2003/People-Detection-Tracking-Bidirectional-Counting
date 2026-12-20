@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #f4f6fb;
+    color: #111827;
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  }
+
+  code,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Crisp light canvas with soft lavender/blue ambient wash matching reference */
+.flowtrack-bg {
+  background-color: #f4f6fb;
+  background-image:
+    radial-gradient(ellipse 40% 35% at 96% 2%, rgba(124, 58, 237, 0.11), transparent 60%),
+    radial-gradient(ellipse 45% 40% at 90% 95%, rgba(99, 102, 241, 0.08), transparent 60%);
+}
+
+/* Elevated crisp white card */
+.glass-panel {
+  background: #ffffff;
+  border: 1px solid #e6eaf5;
+  box-shadow:
+    0 1px 2px rgba(30, 41, 82, 0.04),
+    0 6px 20px rgba(30, 41, 82, 0.045);
+}
+
+/* Vibrant purple range slider matching mockup */
+input[type="range"].purple-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #7c3aed 0%, #a78bfa 55%, #e2e8f0 55%);
+  outline: none;
+}
+
+input[type="range"].purple-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #7c3aed;
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 6px rgba(124, 58, 237, 0.5);
+  cursor: pointer;
+}
+
+input[type="range"].purple-range::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #7c3aed;
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 6px rgba(124, 58, 237, 0.5);
+  cursor: pointer;
+}
+
+/* Dark player timeline scrubber */
+input[type="range"].player-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 5px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.22);
+  outline: none;
+}
+
+input[type="range"].player-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2.5px solid #8b5cf6;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.8);
+  cursor: pointer;
+}
+
+input[type="range"].player-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2.5px solid #8b5cf6;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.8);
+  cursor: pointer;
+}
+
+/* Clean light scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

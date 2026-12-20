@@ -1,0 +1,18 @@
+# FastAPI & Server
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+python-multipart==0.0.19
+
+# Computer Vision & AI
+torch==2.5.1
+torchvision==0.20.1
+ultralytics==8.3.50
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+lapx==0.5.11
+
+# Testing
+pytest==8.3.4
+httpx==0.28.1

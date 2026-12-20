@@ -1,0 +1,10 @@
+# Custom ByteTrack configuration for FlowTrack AI
+# Empirically selected via 45-frame crowded concourse benchmark:
+# fewest unique IDs (39 vs 44), fewest peak lost tracks (21 vs 26), and highest tracked recall.
+tracker_type: bytetrack
+track_high_thresh: 0.20
+track_low_thresh: 0.08
+new_track_thresh: 0.18
+track_buffer: 60
+match_thresh: 0.85
+fuse_score: True

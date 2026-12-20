@@ -1,0 +1,18 @@
+services:
+  flowtrack-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: flowtrack-ai
+    ports:
+      - "7860:7860"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=7860
+      - LOG_LEVEL=INFO
+      - MAX_FILE_SIZE_MB=200
+      - MAX_VIDEO_DURATION_SECONDS=300
+      - MAX_QUEUE_SIZE=5
+    volumes:
+      - ./storage:/app/storage
+    restart: unless-stopped
